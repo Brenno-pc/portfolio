@@ -441,11 +441,11 @@
         );
     }
         .about {
-            width: clamp(375px, 27.05vw, 415px);
+            width: clamp(375px, 27.40vw, 425px);
             /*
             width: 375px; min
-            width: 395px/27.05vw ou 400px/27.40vw (oq ficar melhor no main); default
-            width: 415px ou 420px (oq ficar melhor no main); max
+            width: 395px/27.05vw ou 400px/27.40vw-(ficou melhor se visando o main); default
+            width: 415px ou 425px-(ficou melhor se visando o main); max
             */
             height: auto;
 
