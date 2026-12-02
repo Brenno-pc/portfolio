@@ -25,32 +25,48 @@
             flex-flow: row nowrap;
             justify-content: center;
             align-items: center;
+            /*
+            align-items: end;
+                (se for end, o do social tem q ser center)
+                (se for center, o do social tem q ser start)
+            */
         }
             .footer__title {
-                width: 220px;
+                width: 285px;
                 /*
-                width: clamp(220px, 55.56vw, 280px);
-                width: 220px; min
-                width: 250px/55.56vw; default
-                width: 280px; max
+                width: clamp(270px, 66.67vw, 330px);
+                width: 270px; min
+                width: 285px; default
+
+                width: 330px; max
+                */
+                /*
+                antes:
+                    width: clamp(220px, 55.56vw, 280px);
+                    width: 220px; min
+                    width: 250px/55.56vw; default
+
+                    width: 280px; max
                 */
 
-                font-size: 17.7px;
+                font-size: 19.5px;
                 /*
                 font-size: clamp(17.7px, 4.44vw, 21.5px);
-                font-size: 17.7px; min
-                font-size: 20px/4.44vw; default
+                font-size: 18px; min
+                font-size: 19.5px; default
+
                 font-size: 21.5px; max
                 */
                 
                 font-family: var(--font_italic);
                 font-weight: 500;
                 
-                letter-spacing: 1.5px;
+                letter-spacing: 2px;
                 /*
                 letter-spacing: clamp(1.5px, 0.44vw, 2.5px);
                 letter-spacing: 1.5px; min
                 letter-spacing: 2px/0.44vw; default
+
                 letter-spacing: 2.5px; max
                 */
 
@@ -65,11 +81,17 @@
 
             justify-self: center;
             align-self: start;
-
-            width: clamp(270px, 66.67vw, 330px);
             /*
+            align-self: center;
+                (verificar se fica melhor start ou center)
+            */
+
+            width: 300px;
+            /*
+            width: clamp(270px, 66.67vw, 330px);
             width: 270px; min
             width: 300px/66.67vw; default
+
             width: 330px; max
 
             antes == width: 100%;
@@ -84,15 +106,20 @@
                 justify-self: center;
                 align-self: start;
 
-                width: 60px;
-                height: 60px;
+                width: 66px;
+                height: 66px;
                 /*
                 width = height: clamp(60px, 14.44vw, 70px);
-                width = height: 60px; min
-                width = height: 65px/14.44vw; defauçt
+                width = height: 62px; min
+                width = height: 66px; default
+
                 width = height: 70px; max
                 */
-                margin-top: 20px;
+                margin-top: 30px;
+                /*
+                margin-top: 20px; min
+                margin-top: 30px; default
+                */
                 
                 display: flex;
                 flex-flow: row nowrap;
