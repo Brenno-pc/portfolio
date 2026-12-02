@@ -589,10 +589,10 @@
         grid-row: 5/6;
         grid-column: 1/2;
 
-        
-        /*
         display: grid;
         grid-template-columns: 1fr;
+        /*
+        grid-template-rows: 20% 80% 60%;
         grid-template-rows: 20vh 80vh 60vh; (O PROBLEMA DO FOOTER ENCOLHER ESTÁ AQUI.), como o body tem um grid de 5 linhas cada uma com 100vh no máximo e 768px no mínimo, o footer estava vazando e ocupando mais q isso (anulando assim a regra de (100vh, 768px))
 
         grid-template-rows: 20vh 80vh 60vh;
