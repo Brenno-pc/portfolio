@@ -32,13 +32,12 @@
             */
         }
             .footer__title {
-                width: 285px;
+                width: 270px;
                 /*
                 width: clamp(270px, 66.67vw, 330px);
                 width: 270px; min
                 width: 285px; default
-
-                width: 330px; max
+                width: 300px; max
                 */
                 /*
                 antes:
@@ -49,25 +48,31 @@
                     width: 280px; max
                 */
 
-                font-size: 19.5px;
+                font-size: 18px;
                 /*
                 font-size: clamp(17.7px, 4.44vw, 21.5px);
                 font-size: 18px; min
                 font-size: 19.5px; default
-
-                font-size: 21.5px; max
+                font-size: 21px; max
                 */
                 
                 font-family: var(--font_italic);
                 font-weight: 500;
                 
-                letter-spacing: 2px;
+                letter-spacing: 2.5px;
                 /*
                 letter-spacing: clamp(1.5px, 0.44vw, 2.5px);
                 letter-spacing: 1.5px; min
                 letter-spacing: 2px/0.44vw; default
-
                 letter-spacing: 2.5px; max
+                */
+
+                /*
+                depois:
+                letter-spacing: clamp(1.5px, 0.44vw, 2.5px);
+                letter-spacing: 2.5px; min
+                letter-spacing: 3px/0.44vw; default
+                letter-spacing: 4.5px; max
                 */
 
                 text-align: center;
@@ -86,12 +91,11 @@
                 (verificar se fica melhor start ou center)
             */
 
-            width: 300px;
+            width: 270px;
             /*
             width: clamp(270px, 66.67vw, 330px);
             width: 270px; min
             width: 300px/66.67vw; default
-
             width: 330px; max
 
             antes == width: 100%;
@@ -106,19 +110,20 @@
                 justify-self: center;
                 align-self: start;
 
-                width: 66px;
-                height: 66px;
+                width: 64px;
+                height: 64px;
                 /*
                 width = height: clamp(60px, 14.44vw, 70px);
                 width = height: 62px; min
                 width = height: 66px; default
-
                 width = height: 70px; max
                 */
-                margin-top: 30px;
+
+                margin-top: 20px;
                 /*
                 margin-top: 20px; min
-                margin-top: 30px; default
+                margin-top: 25px; default
+                margin-top: 30px; max
                 */
                 
                 display: flex;
