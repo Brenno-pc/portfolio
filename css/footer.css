@@ -25,54 +25,49 @@
             flex-flow: row nowrap;
             justify-content: center;
             align-items: center;
-            /*
-            align-items: end;
-                (se for end, o do social tem q ser center)
-                (se for center, o do social tem q ser start)
-            */
         }
             .footer__title {
-                width: 270px;
+                width: clamp(270px, 63.33vw, 300px);
                 /*
-                width: clamp(270px, 66.67vw, 330px);
+                depois:
                 width: 270px; min
-                width: 285px; default
+                width: 285px/63.33vw; default
                 width: 300px; max
-                */
-                /*
+
+
+
                 antes:
-                    width: clamp(220px, 55.56vw, 280px);
-                    width: 220px; min
-                    width: 250px/55.56vw; default
-
-                    width: 280px; max
+                width: clamp(220px, 55.56vw, 280px);
+                width: 220px; min
+                width: 250px/55.56vw; default
+                width: 280px; max
                 */
 
-                font-size: 18px;
+                font-size: clamp(18px, 4.33vw, 21px);
                 /*
-                font-size: clamp(17.7px, 4.44vw, 21.5px);
                 font-size: 18px; min
-                font-size: 19.5px; default
+                font-size: 19.5px/4.33vw; default
                 font-size: 21px; max
                 */
                 
                 font-family: var(--font_italic);
                 font-weight: 500;
                 
-                letter-spacing: 2.5px;
+                letter-spacing: clamp(2.5px, 0.67vw, 4.5px);
                 /*
+                depois:
+                letter-spacing: 2.5px; min
+                letter-spacing: 3px/0.67vw; default
+                letter-spacing: 4.5px; max
+                
+                
+                
+                antes:
+                letter-spacing: clamp(1.5px, 0.44vw, 2.5px);
                 letter-spacing: clamp(1.5px, 0.44vw, 2.5px);
                 letter-spacing: 1.5px; min
                 letter-spacing: 2px/0.44vw; default
                 letter-spacing: 2.5px; max
-                */
-
-                /*
-                depois:
-                letter-spacing: clamp(1.5px, 0.44vw, 2.5px);
-                letter-spacing: 2.5px; min
-                letter-spacing: 3px/0.44vw; default
-                letter-spacing: 4.5px; max
                 */
 
                 text-align: center;
@@ -86,19 +81,12 @@
 
             justify-self: center;
             align-self: start;
-            /*
-            align-self: center;
-                (verificar se fica melhor start ou center)
-            */
 
-            width: 270px;
-            /*
             width: clamp(270px, 66.67vw, 330px);
+            /*
             width: 270px; min
             width: 300px/66.67vw; default
             width: 330px; max
-
-            antes == width: 100%;
             */
             height: 75%;
 
@@ -110,17 +98,32 @@
                 justify-self: center;
                 align-self: start;
 
-                width: 64px;
-                height: 64px;
+                width: clamp(64px, 15.11vw, 72px);
+                height: clamp(64px, 15.11vw, 72px);
                 /*
-                width = height: clamp(60px, 14.44vw, 70px);
+                depois:
+                width = height: 64px; min
+                width = height: 68px/15.11vw; default
+                width = height: 72px; max
+                
+
+
+                antes:
                 width = height: 62px; min
                 width = height: 66px; default
                 width = height: 70px; max
                 */
 
-                margin-top: 0px;
+                margin-top: clamp(1px, 1.11vw, 10px);
                 /*
+                depois:
+                margin-top: 1px; min
+                margin-top: 5px/1.11vw; default
+                margin-top: 10px; max
+
+
+
+                antes:
                 margin-top: 20px; min
                 margin-top: 25px; default
                 margin-top: 30px; max
