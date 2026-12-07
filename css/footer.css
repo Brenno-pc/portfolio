@@ -383,15 +383,8 @@
         grid-column: 1/2;
 
         display: grid;
+        grid-template-rows: 0.8fr 1fr;
         grid-template-columns: 1fr;
-        grid-template-rows: repeat(2, 1fr);
-
-        /*
-        grid-template-rows: 20vh 80vh 60vh; (O PROBLEMA DO FOOTER ENCOLHER ESTÁ AQUI.), como o body tem um grid de 5 linhas cada uma com 100vh no máximo e 768px no mínimo, o footer estava vazando e ocupando mais q isso (anulando assim a regra de (100vh, 768px)) - Corrigido
-
-        grid-template-rows: 20vh 80vh 60vh;
-        grid-template-rows: max(160vh, 768px);
-        */
 
         background-color: var(--color-violet_super_dark);
     }
@@ -402,20 +395,29 @@
             display: flex;
             flex-flow: row nowrap;
             justify-content: center;
-            align-items: end;
+            align-items: center;
         }
             .footer__title {
-                font-size: 23.5px;
+                width: 100%;
+                
+                font-size: clamp(26px, 1.99vw, 32px);
                 /*
-                font-size: 23.5px; min
+                font-size: 26px; min
+                font-size: 29px/1.99vw; default
+                font-size: 32px; max
                 */
+                
                 font-family: var(--font_italic);
                 font-weight: 500;
                 
-                letter-spacing: 4px;
+                letter-spacing: clamp(5.5px, 0.45vw, 7.5px);
                 /*
-                letter-spacing: 4px; min
+                letter-spacing: 5.5px; min
+                letter-spacing: 6.5px/0.45vw; default
+                letter-spacing: 7.5px; max
                 */
+
+                text-align: center;
                 color: var(--color-azure);
             }
 
@@ -423,44 +425,103 @@
         .footer__social {
             grid-row: 2/3;
             grid-column: 1/2;
-            
-            justify-self: center;
-            align-self: center;
 
-            width: 100%;
+            justify-self: center;
+            align-self: start;
+
+            width: clamp(800px, 76.03vw, 1420px);
             /*
-            width: 890px; min
-            width: 1020px - 79.65vw; default
-            width: 1350px; max
+            width: 800px; min
+            width: 1110px/76.03vw; default
+            width: 1420px; max
             */
+            height: 75%;
 
             display: flex;
             flex-flow: row nowrap;
-            justify-content: space-evenly;
+            justify-content: space-between;
             align-items: center;
         }
             .footer__link {
-                width: 110px;
-                height: 110px;
+                justify-self: center;
+                align-self: start;
+
+                width: clamp(105px, 8.49vw, 143px);
+                height: clamp(105px, 8.49vw, 143px);
                 /*
-                width = height: 120px; min                
-                width = height: 128px - 10vw; default
-                width = height: 160px; max
+                width = height: 105px; min
+                width = height: 124px/8.49vw; default
+                width = height: 143px; max
                 */
 
-                /*
-                margin-bottom: 195px;
-                margin-bottom: 138px; min
-                margin-bottom: 140px - 11vw; default
-                margin-bottom: 195px; max
-                */
+                display: flex;
+                flex-flow: row nowrap;
+                justify-content: center;
+                align-items: center;
 
-                border-radius: 9px;
                 overflow: hidden;
+                border-radius: 10px;
 
                 color: var(--color-azure);
                 background-color: white;
             }
+                /*
+                .footer__link:nth-of-type(1) {
+                    margin-left: clamp(25px, 8.89vw, 60px);
+                    /*
+                    margin-right: 25px; min
+                    margin-right: 40px/8.89vw; default
+                    margin-right: 60px; max
+                    
+                }
+                .footer__link:nth-of-type(2) {
+                    margin-right: clamp(25px, 8.89vw, 60px);
+                    /*
+                    margin-right: 25px; min
+                    margin-right: 40px/8.89vw; default
+                    margin-right: 60px; max
+                    
+                }
+                .footer__link:nth-of-type(3) {
+                    margin-top: clamp(10px, 4.44vw, 30px);
+                    /*
+                    margin-top: 10px; min
+                    margin-top: 20px/4.44vw; default
+                    margin-top: 30px; max
+                    
+                    
+                    margin-left: clamp(25px, 8.89vw, 60px);
+                    /*
+                    margin-right: 25px; min
+                    margin-right: 40px/8.89vw; default
+                    margin-right: 60px; max
+                    
+                    align-self: start ;
+                }
+                .footer__link:nth-of-type(4) {
+                    margin-top: clamp(10px, 4.44vw, 30px);
+                    /*
+                    margin-top: 10px; min
+                    margin-top: 20px/4.44vw; default
+                    margin-top: 30px; max
+                    
+                    margin-right: clamp(25px, 8.89vw, 60px);
+                    /*
+                    margin-right: 25px; min
+                    margin-right: 40px/8.89vw; default
+                    margin-right: 60px; max
+
+                    align-self: start ;
+                }
+                */
+
+                .footer__icon {
+                    display: block;
+
+                    width: 90%;
+                    height: 90%;
+
+                    border-radius: 50%;
+                    background-color: aqua;
+                }
 }
-
-
