@@ -53,12 +53,12 @@
                 font-family: var(--font_italic);
                 font-weight: 500;
                 
-                letter-spacing: clamp(2.5px, 0.67vw, 4.5px);
+                letter-spacing: clamp(2.5px, 0.67vw, 3.5px);
                 /*
                 depois:
                 letter-spacing: 2.5px; min
                 letter-spacing: 3px/0.67vw; default
-                letter-spacing: 4.5px; max
+                letter-spacing: 3.5px; max
                 
                 
                 
@@ -111,7 +111,7 @@
                 width = height: 64px; min
                 width = height: 68px/15.11vw; default
                 width = height: 72px; max
-                
+
 
 
                 antes:
@@ -233,45 +233,28 @@
             align-items: center;
         }
             .footer__title {
-                width: 300px;
+                width: clamp(300px, 40vw, 340px);
                 /*
-                depois:
-                width: 270px; min
-                width: 285px/63.33vw; default
-                width: 300px; max
-
-
-
-                antes:
-                width: clamp(220px, 55.56vw, 280px);
-                width: 220px; min
-                width: 250px/55.56vw; default
-                width: 280px; max
+                width: 300px; min
+                width: 320px/40vw; default
+                width: 340px; max
                 */
-
-                font-size: 21px;
+                
+                font-size: clamp(21px, 2.75vw, 23px);
                 /*
-                font-size: 21px; max
+                font-size: 21px; min
+                font-size: 22px/2.75vw; default
+                font-size: 23px; max
                 */
                 
                 font-family: var(--font_italic);
                 font-weight: 500;
                 
-                letter-spacing: clamp(2.5px, 0.67vw, 4.5px);
+                letter-spacing: clamp(3.5px, 0.5625vw, 5.5px);
                 /*
-                depois:
-                letter-spacing: 2.5px; min
-                letter-spacing: 3px/0.67vw; default
-                letter-spacing: 4.5px; max
-                
-                
-                
-                antes:
-                letter-spacing: clamp(1.5px, 0.44vw, 2.5px);
-                letter-spacing: clamp(1.5px, 0.44vw, 2.5px);
-                letter-spacing: 1.5px; min
-                letter-spacing: 2px/0.44vw; default
-                letter-spacing: 2.5px; max
+                letter-spacing: 3.5px; min
+                letter-spacing: 4.5px/0.5625vw; default
+                letter-spacing: 5.5px; max
                 */
 
                 text-align: center;
@@ -286,11 +269,11 @@
             justify-self: center;
             align-self: start;
 
-            width: 360px;
+            width: clamp(390px, 55vw, 490px);
             /*
-            width: 270px; min
-            width: 300px/66.67vw; default
-            width: 330px; max
+            width: 390px; min
+            width: 440px/55vw; default
+            width: 490px; max
             */
             height: 75%;
 
@@ -302,35 +285,19 @@
                 justify-self: center;
                 align-self: start;
 
-                width: clamp(64px, 15.11vw, 72px);
-                height: clamp(64px, 15.11vw, 72px);
+                width: clamp(72px, 9.875vw, 86px);
+                height: clamp(72px, 9.875vw, 86px);
                 /*
-                depois:
-                width = height: 64px; min
-                width = height: 68px/15.11vw; default
-                width = height: 72px; max
-                
-
-
-                antes:
-                width = height: 62px; min
-                width = height: 66px; default
-                width = height: 70px; max
+                width = height: 72px; min
+                width = height: 79px/9.875vw; default
+                width = height: 86px; max
                 */
 
-                margin-top: clamp(1px, 1.11vw, 10px);
+                margin-top: clamp(10px, 1.875vw, 20px);
                 /*
-                depois:
-                margin-top: 1px; min
-                margin-top: 5px/1.11vw; default
-                margin-top: 10px; max
-
-
-
-                antes:
-                margin-top: 20px; min
-                margin-top: 25px; default
-                margin-top: 30px; max
+                margin-top: 10px; min
+                margin-top: 15px/1.875vw; default
+                margin-top: 20px; max
                 */
                 
                 display: flex;
