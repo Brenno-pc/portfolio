@@ -75,7 +75,7 @@ html, body {
     height: 100svh; /*caso dê b.o de altura, o problema está aqui.*/
     min-height: 100svh; 
     
-    background-color: var(--color-white);
+    background-color: var(--color-azure);
 }
 
 
@@ -92,7 +92,7 @@ html, body {
 @media screen and (min-width: 0px) and (max-width: 599px){
     body {
         display: grid;
-        grid-template-rows: repeat(5, max(100vh, 600px)) max(50vh, 600px);
+        grid-template-rows: repeat(5, max(100vh, 600px)) max(40vh, 400px); /*testar max(50vh, 500px)*/
         grid-template-columns: 1fr;
     }
 }
