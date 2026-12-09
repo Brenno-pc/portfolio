@@ -8,7 +8,7 @@
 /*MOBILE [0px - 599px]*/
 @media screen and (min-width: 0px) and (max-width: 599px){
     .aside {
-        width: 270px;
+        width: clamp(270px, 66.67vw, 330px);
         /*
         width: 270px; min
         width: 300px/66.67vw; default
@@ -17,7 +17,7 @@
         height: 100%;
 
         display: grid;
-        grid-template-rows: 40% 30% 30%;
+        grid-template-rows: 35% 30% 35%;
         grid-template-columns: 1fr;
         background-color: var(--color-azure);
 
@@ -37,11 +37,11 @@
         }
             .button_return {
                 width: 100%;
-                height: 50px;
+                height: clamp(52px, 12vw, 56px);
                 /*
                 height: clamp(48px, 11.11vw, 54px);
-                height: 50px; min
-                height: 52px; default
+                height: 52px; min
+                height: 54px/12vw; default
                 height: 56px; max
                 */
 
@@ -50,12 +50,11 @@
                 justify-content: center;
                 align-items: center;
                 
-                font-size: 13.5px;
+                font-size: clamp(13px, 3vw, 14px);
                 /*
-                font-size: clamp(13.5px, 3.11vw, 15px);
-                font-size: 13.5px; min
-                font-size: 14px/3.11vw; default 
-                font-size: 15px; max
+                font-size: 13px; min
+                font-size: 13.5px/3vw; default
+                font-size: 14px; max
                 */
 
                 text-decoration: none;
@@ -74,31 +73,31 @@
             align-self: center;
             
             width: 100%;
-            height: 90px; /*setar um valor em px*/
+            height: clamp(90px, 21.11vw, 100px);
             /*
             height: 90px; min
-            
+            height: 95px/21.11vw; default
+            height: 100px; max
             */
+            
             display: flex;
             flex-flow: row wrap;
             justify-content: space-between;
             align-items: center;
         }
             .tag {
-                padding: 8px;
-                /*
                 padding: clamp(8px, 2vw, 10px);
+                /*
                 padding: 8px; min
                 padding: 9px/2vw; default
                 padding: 10px; max
                 */
 
-                font-size: 13px;
+                font-size: clamp(13px, 3vw, 14px);
                 /*
-                font-size: clamp(13.5px, 3.11vw, 15px);
-                font-size: 13.5px; min
-                font-size: 14px/3.11vw; default
-                font-size: 15px; max
+                font-size: 13px; min
+                font-size: 13.5px/3vw; default
+                font-size: 14px; max
                 */
 
                 border-radius: 3px;
@@ -122,16 +121,20 @@
             .copyright {
                 width: 100%;
 
-                margin-bottom: 10px;
+                margin-bottom: clamp(6px, 1.56vw, 8px);
+                /*
+                margin-bottom: 6px; min
+                margin-bottom: 7px/1.56vw; default
+                margin-bottom: 8px; max
+                */
 
                 font-family: var(--font_italic);
 
-                font-size: 13px;
+                font-size: clamp(13px, 3vw, 14px);
                 /*
-                font-size: clamp(13px, 3.11vw, 15px);
                 font-size: 13px; min
-                font-size: 14px/3.11vw; default
-                font-size: 15px; max
+                font-size: 13.5px/3vw; default
+                font-size: 14px; max
                 */
 
                 font-weight: 500;
