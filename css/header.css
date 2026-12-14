@@ -165,10 +165,12 @@
                         background-color: var(--color-azure);
                     }
                         .tools_icon {
-                            width: 90%;
+                            width: 90%; /*alterar*/
                             height: 90%;
-                            border-radius: 50%;
+                            /*
+                            border-radius: 30%;
                             background-color: var(--color-violet_dark);
+                            */
                         }
 
             .about__links {
