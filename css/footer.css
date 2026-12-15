@@ -141,7 +141,7 @@
                 align-items: center;
 
                 overflow: hidden;
-                border-radius: 10px;
+                border-radius: 50%;
 
                 color: var(--color-azure);
                 background-color: white;
@@ -199,11 +199,13 @@
                 .footer__icon {
                     display: block;
 
-                    width: 90%;
-                    height: 90%;
-
-                    border-radius: 50%;
-                    background-color: aqua;
+                    width: clamp(28px, 6.67vw, 32px);
+                    height: clamp(28px, 6.67vw, 32px);
+                    /*
+                    width = height: 28px; min
+                    width = height: 30px/6.67vw; default
+                    width = height: 32px; max
+                    */
                 }
 }
 

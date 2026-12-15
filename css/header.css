@@ -160,16 +160,17 @@
                         width = height: 40px/8.89vw; default
                         width = height: 42px; max
                         */
-
+                        overflow: hidden;
                         border-radius: 50%;
                         background-color: var(--color-azure);
                     }
                         .tools_icon {
-                            width: 90%; /*alterar*/
-                            height: 90%;
+                            width: clamp(18px, 4.44vw, 22px);
+                            height: clamp(18px, 4.44vw, 22px);
                             /*
-                            border-radius: 30%;
-                            background-color: var(--color-violet_dark);
+                            width = height: 18px; min
+                            width = height: 20px/4.44vw; default
+                            width = height: 22px; max
                             */
                         }
 
@@ -368,15 +369,18 @@
                         width = height: 47px/5.875vw; default
                         width = height: 49px; max
                         */
-
+                        overflow: hidden;
                         border-radius: 50%;
                         background-color: var(--color-azure);
                     }
                         .tools_icon {
-                            width: 90%;
-                            height: 90%;
-                            border-radius: 50%;
-                            background-color: var(--color-violet_dark);
+                            width: clamp(22px, 3vw, 26px);
+                            height: clamp(22px, 3vw, 26px);
+                            /*
+                            width = height: 22px; min
+                            width = height: 24px/3vw; default
+                            width = height: 26px; max
+                            */
                         }
 
             .about__links {
@@ -565,15 +569,18 @@
                         width = height: 50px/3.42vw; default
                         width = height: 51px; max
                         */
-
+                        overflow: hidden;
                         border-radius: 50%;
                         background-color: var(--color-azure);
                     }
                         .tools_icon {
-                            width: 90%;
-                            height: 90%;
-                            border-radius: 50%;
-                            background-color: var(--color-violet_dark);
+                            width: clamp(26px, 1.92vw, 30px);
+                            height: clamp(26px, 1.92vw, 30px);
+                            /*
+                            width = height: 26px; min
+                            width = height: 28px; default
+                            width = height: 30px; max
+                            */
                         }
 
             .about__links {
