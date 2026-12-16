@@ -201,11 +201,15 @@
                     font-size: 14px/3.11vw; default
                     font-size: 15px; max
                     */
+                    font-weight: 500;
 
                     text-decoration: none;
                     border-radius: 3px;
+
+                    color: var(--color-violet_super_dark);
                     background-color: var(--color-azure);
                 }
+
                     .links--projects {
                         margin-bottom: clamp(8px, 2.22vw, 10px);
                         /*
