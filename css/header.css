@@ -209,6 +209,14 @@
                     color: var(--color-violet_super_dark);
                     background-color: var(--color-azure);
                 }
+                    .links:hover {
+                        font-weight: 600;
+
+                        transition: background-color 0.8s linear, color 0.8s linear;
+
+                        color: var(--color-azure);
+                        background-color: var(--color-violet_super_dark);
+                    }
 
                     .links--projects {
                         margin-bottom: clamp(8px, 2.22vw, 10px);
@@ -414,11 +422,24 @@
                     font-size: 15.8px/1.975vw; default
                     font-size: 16px; max
                     */
+                    font-weight: 500;
 
                     text-decoration: none;
                     border-radius: 3px;
+
+                    color: var(--color-violet_super_dark);
                     background-color: var(--color-azure);
                 }
+
+                    .links:hover {
+                        font-weight: 600;
+
+                        transition: background-color 0.8s linear, color 0.8s linear;
+
+                        color: var(--color-azure);
+                        background-color: var(--color-violet_super_dark);
+                    }
+
                     .links--projects {
                         margin-bottom: 10px;
                     }
@@ -624,11 +645,23 @@
                     font-size: 16.5px/1.13vw; default
                     font-size: 17px; max
                     */
+                    font-weight: 500;
 
                     text-decoration: none;
                     border-radius: 3px;
+
+                    color: var(--color-violet_super_dark);
                     background-color: var(--color-azure);
                 }
+                    .links:hover {
+                        font-weight: 600;
+
+                        transition: background-color 0.8s linear, color 0.8s linear;
+
+                        color: var(--color-azure);
+                        background-color: var(--color-violet_super_dark);
+                    }
+
                     .links--projects {
                         margin: 0px;
                     }
