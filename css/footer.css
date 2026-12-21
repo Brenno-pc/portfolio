@@ -1,9 +1,5 @@
 @charset "utf-8";
 
-/*ter q dividir em 2
-    1° parte == title, links + button para voltar ao topo
-    2° parte == créditos e tags
-*/
 
 /*MOBILE [0px - 599px]*/
 @media screen and (min-width: 0px) and (max-width: 599px){
@@ -29,18 +25,9 @@
             .footer__title {
                 width: clamp(270px, 63.33vw, 300px);
                 /*
-                depois:
                 width: 270px; min
                 width: 285px/63.33vw; default
                 width: 300px; max
-
-
-
-                antes:
-                width: clamp(220px, 55.56vw, 280px);
-                width: 220px; min
-                width: 250px/55.56vw; default
-                width: 280px; max
                 */
 
                 font-size: clamp(18px, 4.33vw, 21px);
@@ -55,19 +42,9 @@
                 
                 letter-spacing: clamp(2.5px, 0.67vw, 3.5px);
                 /*
-                depois:
                 letter-spacing: 2.5px; min
                 letter-spacing: 3px/0.67vw; default
                 letter-spacing: 3.5px; max
-                
-                
-                
-                antes:
-                letter-spacing: clamp(1.5px, 0.44vw, 2.5px);
-                letter-spacing: clamp(1.5px, 0.44vw, 2.5px);
-                letter-spacing: 1.5px; min
-                letter-spacing: 2px/0.44vw; default
-                letter-spacing: 2.5px; max
                 */
 
                 text-align: center;
@@ -107,32 +84,16 @@
                 width: clamp(64px, 15.11vw, 72px);
                 height: clamp(64px, 15.11vw, 72px);
                 /*
-                depois:
                 width = height: 64px; min
                 width = height: 68px/15.11vw; default
                 width = height: 72px; max
-
-
-
-                antes:
-                width = height: 62px; min
-                width = height: 66px; default
-                width = height: 70px; max
                 */
 
                 margin-top: clamp(1px, 1.11vw, 10px);
                 /*
-                depois:
                 margin-top: 1px; min
                 margin-top: 5px/1.11vw; default
                 margin-top: 10px; max
-
-
-
-                antes:
-                margin-top: 20px; min
-                margin-top: 25px; default
-                margin-top: 30px; max
                 */
                 
                 display: flex;
@@ -143,58 +104,13 @@
                 overflow: hidden;
                 border-radius: 50%;
 
-                color: var(--color-azure);
-                background-color: white;
+                background-color: var(--color-azure);
             }
-                /*
-                .footer__link:nth-of-type(1) {
-                    margin-left: clamp(25px, 8.89vw, 60px);
-                    /*
-                    margin-right: 25px; min
-                    margin-right: 40px/8.89vw; default
-                    margin-right: 60px; max
-                    
+                .footer__link:active {
+                    transform: scale(0.70);
+                    transition: transform 0.8s linear, background-color 0.8s linear;
+                    background-color: var(--color-white);
                 }
-                .footer__link:nth-of-type(2) {
-                    margin-right: clamp(25px, 8.89vw, 60px);
-                    /*
-                    margin-right: 25px; min
-                    margin-right: 40px/8.89vw; default
-                    margin-right: 60px; max
-                    
-                }
-                .footer__link:nth-of-type(3) {
-                    margin-top: clamp(10px, 4.44vw, 30px);
-                    /*
-                    margin-top: 10px; min
-                    margin-top: 20px/4.44vw; default
-                    margin-top: 30px; max
-                    
-                    
-                    margin-left: clamp(25px, 8.89vw, 60px);
-                    /*
-                    margin-right: 25px; min
-                    margin-right: 40px/8.89vw; default
-                    margin-right: 60px; max
-                    
-                    align-self: start ;
-                }
-                .footer__link:nth-of-type(4) {
-                    margin-top: clamp(10px, 4.44vw, 30px);
-                    /*
-                    margin-top: 10px; min
-                    margin-top: 20px/4.44vw; default
-                    margin-top: 30px; max
-                    
-                    margin-right: clamp(25px, 8.89vw, 60px);
-                    /*
-                    margin-right: 25px; min
-                    margin-right: 40px/8.89vw; default
-                    margin-right: 60px; max
-
-                    align-self: start ;
-                }
-                */
 
                 .footer__icon {
                     display: block;
@@ -310,58 +226,13 @@
                 overflow: hidden;
                 border-radius: 50%;
 
-                color: var(--color-azure);
-                background-color: white;
+                background-color: var(--color-azure);
             }
-                /*
-                .footer__link:nth-of-type(1) {
-                    margin-left: clamp(25px, 8.89vw, 60px);
-                    /*
-                    margin-right: 25px; min
-                    margin-right: 40px/8.89vw; default
-                    margin-right: 60px; max
-                    
+                .footer__link:active {
+                    transform: scale(0.70);
+                    transition: transform 0.8s linear, background-color 0.8s linear;
+                    background-color: var(--color-white);
                 }
-                .footer__link:nth-of-type(2) {
-                    margin-right: clamp(25px, 8.89vw, 60px);
-                    /*
-                    margin-right: 25px; min
-                    margin-right: 40px/8.89vw; default
-                    margin-right: 60px; max
-                    
-                }
-                .footer__link:nth-of-type(3) {
-                    margin-top: clamp(10px, 4.44vw, 30px);
-                    /*
-                    margin-top: 10px; min
-                    margin-top: 20px/4.44vw; default
-                    margin-top: 30px; max
-                    
-                    
-                    margin-left: clamp(25px, 8.89vw, 60px);
-                    /*
-                    margin-right: 25px; min
-                    margin-right: 40px/8.89vw; default
-                    margin-right: 60px; max
-                    
-                    align-self: start ;
-                }
-                .footer__link:nth-of-type(4) {
-                    margin-top: clamp(10px, 4.44vw, 30px);
-                    /*
-                    margin-top: 10px; min
-                    margin-top: 20px/4.44vw; default
-                    margin-top: 30px; max
-                    
-                    margin-right: clamp(25px, 8.89vw, 60px);
-                    /*
-                    margin-right: 25px; min
-                    margin-right: 40px/8.89vw; default
-                    margin-right: 60px; max
-
-                    align-self: start ;
-                }
-                */
 
                 .footer__icon {
                     display: block;
@@ -466,58 +337,13 @@
                 overflow: hidden;
                 border-radius: 50%;
 
-                color: var(--color-azure);
-                background-color: white;
+                background-color: var(--color-azure);
             }
-                /*
-                .footer__link:nth-of-type(1) {
-                    margin-left: clamp(25px, 8.89vw, 60px);
-                    /*
-                    margin-right: 25px; min
-                    margin-right: 40px/8.89vw; default
-                    margin-right: 60px; max
-                    
+                .footer__link:hover {
+                    transform: scale(1.18);
+                    transition: transform 0.8s linear;
+                    background-color: var(--color-white);
                 }
-                .footer__link:nth-of-type(2) {
-                    margin-right: clamp(25px, 8.89vw, 60px);
-                    /*
-                    margin-right: 25px; min
-                    margin-right: 40px/8.89vw; default
-                    margin-right: 60px; max
-                    
-                }
-                .footer__link:nth-of-type(3) {
-                    margin-top: clamp(10px, 4.44vw, 30px);
-                    /*
-                    margin-top: 10px; min
-                    margin-top: 20px/4.44vw; default
-                    margin-top: 30px; max
-                    
-                    
-                    margin-left: clamp(25px, 8.89vw, 60px);
-                    /*
-                    margin-right: 25px; min
-                    margin-right: 40px/8.89vw; default
-                    margin-right: 60px; max
-                    
-                    align-self: start ;
-                }
-                .footer__link:nth-of-type(4) {
-                    margin-top: clamp(10px, 4.44vw, 30px);
-                    /*
-                    margin-top: 10px; min
-                    margin-top: 20px/4.44vw; default
-                    margin-top: 30px; max
-                    
-                    margin-right: clamp(25px, 8.89vw, 60px);
-                    /*
-                    margin-right: 25px; min
-                    margin-right: 40px/8.89vw; default
-                    margin-right: 60px; max
-
-                    align-self: start ;
-                }
-                */
 
                 .footer__icon {
                     display: block;
