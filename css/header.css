@@ -209,19 +209,29 @@
                     color: var(--color-violet_super_dark);
                     background-color: var(--color-azure);
                 }
-                    .links:active {
+                    .links:hover {
                         font-weight: 600;
 
+                        transition: background-color 0.8s linear, color 0.8s linear;
+
+                        color: var(--color-azure);
+                        background-color: var(--color-violet_super_dark);
+                    }
+                    /*
+                    .links:active {
+                        font-weight: 600;
+                        
                         transform: scale(0.90);
                         transition: 
-                            transform 0.5s linear,
-                            background-color 0.8s linear,
-                            color 0.8s linear
+                        transform 0.5s linear,
+                        background-color 0.8s linear,
+                        color 0.8s linear
                         ;
                         
                         color: var(--color-azure);
                         background-color: var(--color-violet_super_dark);
                     }
+                    */
                     
                     .links--projects {
                         margin-bottom: clamp(8px, 2.22vw, 10px);
@@ -435,16 +445,11 @@
                     color: var(--color-violet_super_dark);
                     background-color: var(--color-azure);
                 }
-                    .links:active {
+                    .links:hover {
                         font-weight: 600;
 
-                        transform: scale(0.90);
-                        transition: 
-                            transform 0.5s linear,
-                            background-color 0.8s linear,
-                            color 0.8s linear
-                        ;
-                        
+                        transition: background-color 0.8s linear, color 0.8s linear;
+
                         color: var(--color-azure);
                         background-color: var(--color-violet_super_dark);
                     }

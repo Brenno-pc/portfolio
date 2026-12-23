@@ -141,16 +141,11 @@
                     color: var(--color-violet_super_dark);
                     background-color: var(--color-azure);
                 }
-                    .button:active {
+                    .button:hover {
                         font-weight: 600;
 
-                        transform: scale(0.90);
-                        transition: 
-                            transform 0.5s linear,
-                            background-color 0.8s linear,
-                            color 0.8s linear
-                        ;
-                        
+                        transition: background-color 0.8s linear, color 0.8s linear;
+
                         color: var(--color-azure);
                         background-color: var(--color-violet_super_dark);
                     }
@@ -312,19 +307,15 @@
                     color: var(--color-violet_super_dark);
                     background-color: var(--color-azure);
                 }
-                    .button:active {
+                    .button:hover {
                         font-weight: 600;
 
-                        transform: scale(0.90);
-                        transition: 
-                            transform 0.5s linear,
-                            background-color 0.8s linear,
-                            color 0.8s linear
-                        ;
-                        
+                        transition: background-color 0.8s linear, color 0.8s linear;
+
                         color: var(--color-azure);
                         background-color: var(--color-violet_super_dark);
                     }
+                    
                     .button--open {
                         margin-bottom: clamp(7px, 1vw, 9px);
                         /*
