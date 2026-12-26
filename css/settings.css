@@ -75,6 +75,8 @@ html, body {
     height: 100svh; /*caso dê b.o de altura, o problema está aqui.*/
     min-height: 100svh; 
     
+    scroll-behavior: smooth;
+    
     background-color: var(--color-azure);
 }
 
